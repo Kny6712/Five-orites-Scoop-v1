@@ -100,10 +100,10 @@
     "firebase-tools": "^15.32.0",
     "husky": "^9.1.7",
     "lint-staged": "^15.5.2",
-    "prettier": "^3.9.9",
+    "prettier": "^3.10.3",
     "prettier-plugin-organize-imports": "^4.3.0",
     "ts-node": "^10.9.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~5.2.0"
   },
   "//overrides": "@angular/fire@17 declares an OPTIONAL peer on firebase-tools@^13, but this project needs firebase-tools 15 for `firebase emulators:exec` (the v1 Firestore emulator it ships). Without this override every `npm install` dies with ERESOLVE. The peer is genuinely optional — it is only used by `ng add @angular/fire` when scaffolding emulators, which this project configures by hand in firebase.json.",
